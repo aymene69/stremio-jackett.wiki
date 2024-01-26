@@ -3,7 +3,7 @@ During this guide, I will show you how to selfhost the addon FOR FREE!
 (If you already have a VPS, go to step 16)
 
 ## Guide
-We will be using Oracle Cloud for that.
+We will be using Oracle Cloud for that. They provide a free VPS lifetime (https://www.oracle.com/cloud/free/)
 1) Go to https://www.oracle.com/cloud/free/ and select "Start for free"
 2) Register normally, enter your credit card at the end, and remember your login details
 3) Login here https://www.oracle.com/cloud/sign-in.html and go to Instances 
