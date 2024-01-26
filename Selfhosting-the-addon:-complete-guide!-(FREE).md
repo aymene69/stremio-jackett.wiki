@@ -49,7 +49,9 @@ We will be using Oracle Cloud for that.
 
 
 16) Copy and paste the following command:
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"`
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"
+```
 
 17) It will update and install packages necessary for installing the addon and Jackett.
 
