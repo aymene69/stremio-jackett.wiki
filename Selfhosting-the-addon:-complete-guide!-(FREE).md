@@ -1,8 +1,8 @@
 During this guide, I will show you how to selfhost the addon FOR FREE!
 
-(If you already have a VPS, go to step 2)
+(If you already have a VPS, go to step 16)
 
-## 1) Getting a free VPS (Virtual Private Server)
+## Selfhosting for free the addon
 We will be using Oracle Cloud for that.
 1) Go to https://www.oracle.com/cloud/free/ and select "Start for free"
 2) Register normally, enter your credit card at the end, and remember your login details
@@ -37,18 +37,19 @@ We will be using Oracle Cloud for that.
 
 15)
 - For Windows
-1) Download MobaXterm https://mobaxterm.mobatek.net/download-home-edition.html
-2) Go to session, select SSH. In remote host, put the IP you saved just before, and check username and write "ubuntu". Click on advanced settings, check "use private key" and select the file you downloaded ending with ".key"
-3) Hit OK, and you're connected to your free VPS!
+  - Download MobaXterm https://mobaxterm.mobatek.net/download-home-edition.html
+  - Go to session, select SSH. In remote host, put the IP you saved just before, and check username and write "ubuntu". Click on advanced settings, check "use private key" and select the file you downloaded ending with ".key"
+  - Hit OK, and you're connected to your free VPS!
 
 
 - For macOS
-1) Open Terminal, and go to the directory where you downloaded the file ending with ".key" (typically `cd Downloads`)
-2) Type `chmod 400 yourfile.key`. Don't forget to replace yourfile.key with the name of the file you downloaded.
-3) Then type `ssh -i yourfile.key ubuntu@vps_ip`. Don't forget to replace yourfile.key with the name of the file you downloaded and vps_ip with the IP you saved just before. You're connected to your VPS!
+  - Open Terminal, and go to the directory where you downloaded the file ending with ".key" (typically `cd Downloads`)
+  - Type `chmod 400 yourfile.key`. Don't forget to replace yourfile.key with the name of the file you downloaded.
+  - Then type `ssh -i yourfile.key ubuntu@vps_ip`. Don't forget to replace yourfile.key with the name of the file you downloaded and vps_ip with the IP you saved just before. You're connected to your VPS!
+
 
 16) Copy and paste the following command:
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"`
 
 17) It will update and install packages necessary for installing the addon and Jackett.
 
