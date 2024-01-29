@@ -1,6 +1,4 @@
-During this guide, I will show you how to selfhost the addon FOR FREE!
-
-(If you already have a VPS, go to step 16)
+During this guide, I will show you how to selfhost the addon for free on Oracle Cloud
 
 ## Guide
 We will be using Oracle Cloud for that. They provide a free VPS lifetime (https://www.oracle.com/cloud/free/)
