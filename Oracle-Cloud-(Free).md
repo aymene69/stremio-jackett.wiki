@@ -28,7 +28,7 @@ We will be using Oracle Cloud for that. They provide a free VPS lifetime (https:
 11) Under security list, select the Default security list
 12) Click add Ingress Rules and fill everything like in the picture below
 
-![](https://i.imgur.com/CacobcE.png)
+![](https://i.imgur.com/Z7rKH9I.png)
 
 13) Click "Add ingress rules" and go back to the instance page (the one you came on in step 10)
 14) Under Primary VNIC, save somewhere the Public IPV4 address, you will need it later.
