@@ -48,7 +48,7 @@ We will be using Oracle Cloud for that. They provide a free VPS lifetime (https:
 
 16) Copy and paste the following command:
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/deployment/install.sh)"
 ```
 
 17) It will update and install packages necessary for installing the addon and Jackett.
