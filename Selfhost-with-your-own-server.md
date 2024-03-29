@@ -5,7 +5,7 @@ I assume you are on Linux and have ports 80 and 443 opened.
 
 1) Copy and paste the following command:
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/aymene69/stremio-jackett/main/deployment/install.sh)"
 ```
 
 2) It will update and install packages necessary for installing the addon and Jackett.
